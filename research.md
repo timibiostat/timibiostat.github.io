@@ -4,30 +4,28 @@ title: What we do
 permalink: /research/
 ---
 
-# Design of clinical trials in cardiovascular research 
+## Design and Analysis of Cardiovascular Clinical Trials
 
-Our team has many years of advanced expertise in the design and analysis of clinical trials (from phase II to IV) in cardiovascular research. You can find a comprehensive list of our current and past clinical trials [here](https://timi.org/clinical-trials/){:target="_blank"}.
+We lead the statistical design and analysis of phase II–IV cardiovascular clinical trials conducted by the TIMI Study Group. We work with clinical investigators to define study objectives and endpoints, develop statistical analysis plans, and interpret trial findings. Explore [current and completed TIMI clinical trials](https://timi.org/clinical-trials/).
 
-# Statistical analysis of clinical and epidemiologic studies
+## Statistical Analysis of Clinical and Epidemiologic Studies
 
-We are responsible for conducting all statistical analyses for research projects at the TIMI Study Group. A full list of TIMI's publications and presentations can be found [here](https://timi.org/media/){:target="_blank"}. Our expertise cover a wide range of standard and advanced methodologies including:
+We collaborate with TIMI investigators on clinical and epidemiologic studies, contributing to study design, data analysis, and interpretation. Our areas of expertise include:
 
-- Survival analysis
-- Mixed-effect and longitudinal models
+- Survival and time-to-event analysis
+- Mixed-effects models and longitudinal data analysis
 - Meta-analysis
 - Clinical prediction modeling
-- Machine learning 
-- Analysis of high-dimensional biomarkers ("omics" data) 
-- Genetics/Bioinformatics
+- Machine learning
+- Analysis of high-dimensional biomarker and omics data
+- Statistical genetics and bioinformatics
 
-# Statistical research and software development
+Browse [TIMI publications and presentations](https://timi.org/media/).
 
-See [Research and Software](https://timibiostat.github.io/stats/) page test test
+## Statistical Research and Software Development
 
-# Statistical Education
+We develop statistical methods and software to address questions in cardiovascular research. Our work spans the design and analysis of contemporary clinical trials, statistical topics in clinical epidemiology, and methods for analyzing complex biomarker and omics data in precision medicine. Visit [Research and Software](https://timibiostat.github.io/stats/) for methods publications, presentations, and code.
 
-See [Tools for Clinicians](https://timibiostat.github.io/tools/) page 
+## Statistical Education
 
-
-
-
+We develop educational materials on statistical methods and their application to clinical research. Visit [Tools for Clinicians](https://timibiostat.github.io/tools/) for statistical presentations and interactive clinical risk calculators.
