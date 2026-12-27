@@ -42,7 +42,7 @@
   text-decoration: underline;
 }
 
-.site-header .site-nav {
+.site-header {
   display: none;
 }
   
