@@ -56,9 +56,7 @@
 
 <img class="timi-home-banner" src="https://timibiostat.github.io/docs/timi-biostatistics-banner.png" alt="TIMI Biostatistics">
 
-We are the biostatistics team of the Thrombolysis in Myocardial Infarction (TIMI) Study Group. Our team is responsible for the statistical design and analysis of all clinical trials conducted by TIMI. We also collaborate with TIMI investigators on clinical and epidemiologic studies, contributing to study design, data analysis, and interpretation.
-
-We develop statistical methods and software for cardiovascular research, with work ranging from the design and analysis of contemporary clinical trials to the analysis of complex biomarker and omics data in precision medicine.
+This is the official website of the biostatistics team of the [Thrombolysis in Myocardial Infarction (TIMI) Study Group.](https://timi.org/) Our team is responsible for the statistical design and analysis of all clinical trials conducted by TIMI. We also collaborate with TIMI investigators on clinical and epidemiologic studies, contributing to study design, data analysis, and interpretation. We further develop statistical methods and software for cardiovascular research, with work ranging from the design and analysis of contemporary clinical trials to the analysis of complex biomarker and omics data in precision medicine.
 
 <nav class="timi-home-links" aria-label="Explore TIMI Biostatistics">
   <a class="timi-home-card" href="https://timibiostat.github.io/research/">
