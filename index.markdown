@@ -5,22 +5,18 @@ layout: page
 
 <img style="float: left;" hspace="20" src="https://timibiostat.github.io/docs/logo_timi.png">
 
-This is the official website of the Biostatistics team of the Thrombolysis in Myocardial Infarction (TIMI) Study Group.
+This is the official website of the Biostatistics team of the [Thrombolysis in Myocardial Infarction (TIMI) Study Group](https://timi.org/). Our team is responsible for the statistical design and analysis of all clinical trials conducted by TIMI. We also collaborate with TIMI investigators on clinical and epidemiologic studies, contributing to study design, data analysis, and interpretation. We also develop statistical methods and software for cardiovascular research, with work ranging from the design and analysis of contemporary clinical trials to the analysis of complex biomarker and omics data in precision medicine.
 
-TIMI Biostatistics is responsible for the design and analysis of research study from the TIMI Study Group. You can find detailed information on the different aspects of our research and work at the page [what we do](https://timibiostat.github.io/research/).
+- [What we do](/research/) — Overview of our work in trial design, statistical analysis, and methods development.
+- [Tools for Clinicians](/tools/) — Interactive risk score calculators, educational papers and presentations on statistical topics in clinical research.
+- [Research and Software](/stats/) — Methods publications, presentations, and accompanying code, including R packages and SAS macros.
+- [People](/people/) — Current and former members of the TIMI Biostatistics team.
 
-The page [tools for clinicians](https://timibiostat.github.io/tools/) includes a set of educational tools such as presentations on statistical topics and online risk scores calculators.
 
-Material related to our research on biostatistical methods and software material, including SAS macros and R packages, can instead be found at the [Research](https://timibiostat.github.io/stats/) page.
+## News
 
-See the page [people](https://timibiostat.github.io/people/) for a list of current and former member, and potential job opportunities
+- **September 25, 2026** — Congratulations to former TIMI Biostatistics intern Robert Thiesmeier on successfully defending his doctoral thesis at Karolinska Institutet in Sweden. His [doctoral thesis](https://openarchive.ki.se/articles/thesis/Statistical_methods_for_systematically_missing_data_in_research_synthesis/32415228?file=67856661) includes research he conducted at TIMI.
 
-NEWS: 
-
-- July 26, 2023. Michael Palazzolo will present at [JSM 2023](https://ww2.amstat.org/meetings/jsm/2023/) on August 9, in Toronto (Canada), on Flexible Splines Modeling of Absolute Risks in Survival Analysis with R and SAS
-
-- May 25, 2023. The updated website is up and running
-
-- February 3, 2023. Congratulations to Michael Palazzolo who received the John J. Bartko Award at the ASA Conference on Statistical Practice in San Francisco, Feb 2-4
+- **July 27, 2026** — Congratulations to Frederick Kamanu, PhD, who won second prize in the oral presentation competition at the 2026 Conference on Intelligent Systems for Molecular Biology (ISMB) for his presentation, “Machine Learning-Based Deconstruction of Polygenic Risk Scores for Identification of Age-Dependent Genetic Effects.”
 
 
