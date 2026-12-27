@@ -42,6 +42,10 @@
   text-decoration: underline;
 }
 
+.site-header .site-nav {
+  display: none;
+}
+  
 .timi-home-card-description {
   display: block;
   line-height: 1.45;
