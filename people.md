@@ -144,12 +144,13 @@ members:
 ## Team Photos
 
 <div class="timi-team-photos">
-  <img src="https://timibiostat.github.io/docs/timistats.png" alt="TIMI Biostatistics team" loading="lazy">
   <img src="https://timibiostat.github.io/docs/dinner.jpg" alt="TIMI Biostatistics team at dinner" loading="lazy">
 </div>
 
 ## Former Members
 
+- Aurora Gaeta, PhD — Intern
+- Robert Thiesmeier, PhD — Intern
 - Minao Tang, MS — Lead Biostatistician
 - Yared Gurmu, PhD — Lead Biostatistician
 - Francesco Nordio, PhD — Lead Biostatistician
@@ -160,4 +161,4 @@ members:
 - Marco Trevisan, MS — Intern
 - Ping He, MS — Lead Biostatistician
 - Jing Zhou, MS — Lead Biostatistician
-- Robert Thiesmeier, PhD — Intern
+
