@@ -22,7 +22,7 @@ We are responsible for conducting all statistical analyses for research projects
 
 # Statistical research and software development
 
-See [Research and Software](https://timibiostat.github.io/stats/) page test
+See [Research and Software](https://timibiostat.github.io/stats/) page test test
 
 # Statistical Education
 
