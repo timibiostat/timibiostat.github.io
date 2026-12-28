@@ -7,8 +7,10 @@ permalink: /stats/
 ## Selected Publications
 
 - **Lai YP et al.** [Machine Learning–Based Discovery of Clinical Heterogeneity in Polygenic Risk for Coronary Artery Disease](https://doi.org/10.1093/aje/kwag321). *American Journal of Epidemiology*, 2026.
+  - [Manuscript repository](https://github.com/yi-pin-lai/ML-based-discovery-of-interactions)
 
 - **Thiesmeier R et al.** [Missing Lactate Values in Critical Care Registries: A Multiple Imputation Framework for Cardiogenic Shock Research](https://doi.org/10.1016/j.jclinepi.2026.112426). *Journal of Clinical Epidemiology*, 2026.
+  - [Manuscript repository](https://github.com/robertthiesmeier/missing_lactate)
 
 - **Perlino F et al.** [A Bayesian Parametric and Nonparametric Approach for the Imputation of Multivariate Left-Censored Data Due to Limit of Detection](https://doi.org/10.1002/sim.70326). *Statistics in Medicine*, 2025.
 
@@ -17,6 +19,7 @@ permalink: /stats/
 - **Thiesmeier R et al.** [Statistical Approaches for Systematically Missing Covariates in Individual Participant Data Meta-Analysis: Insights and Applications Using 5 Large Cardiovascular Trials](https://doi.org/10.1093/aje/kwaf226). *American Journal of Epidemiology*, 2025.
 
 - **Bellavia A et al.** [Unsupervised Clustering Approach to Assess Heterogeneity of Treatment Effects Across Patient Phenotypes in Randomized Clinical Trials](https://doi.org/10.1016/j.cct.2024.107778). *Contemporary Clinical Trials*, 2025.
+  - [Software Material](https://github.com/andreabellavia/clusteringHTE)
 
 - **Bellavia A et al.** [Estimating and Presenting Hazard Ratios and Absolute Risks from a Cox Model with Complex Nonlinear Interactions](https://doi.org/10.1093/aje/kwae037). *American Journal of Epidemiology*, 2024.
   - [R code](https://timibiostat.github.io/docs/R_code.R) · [SAS macros](https://timibiostat.github.io/docs/SAS_macros.txt)
