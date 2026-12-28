@@ -13,50 +13,97 @@ members:
   - name: Kyungah (Kelly) Im, PhD
     role: Associate Director
     initials: KI
+    # photo: "https://timibiostat.github.io/docs/people/sabina-murphy.jpg"
+    # link: "https://example.org/profile"
+    # bio: "Add a short bio here."
 
+    
   - name: Julia F. Kuder, MA
     role: Director of Statistical Programming
     initials: JK
+    # photo: "https://timibiostat.github.io/docs/people/sabina-murphy.jpg"
+    # link: "https://example.org/profile"
+    # bio: "Add a short bio here."
 
+    
   - name: Andrea Bellavia, PhD
     role: Director of Statistical Education
     initials: AB
+    # photo: "https://timibiostat.github.io/docs/people/sabina-murphy.jpg"
+     link: "https://andreabellavia.github.io/"
+     bio: "Test"
 
+    
   - name: Erica L. Goodrich, MS
     role: Lead Biostatistician
     initials: EG
+    # photo: "https://timibiostat.github.io/docs/people/sabina-murphy.jpg"
+    # link: "https://example.org/profile"
+    # bio: "Add a short bio here."
 
+    
   - name: Jianping Guo, MS
     role: Lead Biostatistician
     initials: JG
+    # photo: "https://timibiostat.github.io/docs/people/sabina-murphy.jpg"
+    # link: "https://example.org/profile"
+    # bio: "Add a short bio here."
 
+    
   - name: Jeong-Gun Park, PhD
     role: Lead Biostatistician
     initials: JP
+    # photo: "https://timibiostat.github.io/docs/people/sabina-murphy.jpg"
+    # link: "https://example.org/profile"
+    # bio: "Add a short bio here."
 
-  - name: Fredrick Kinyua, PhD
+    
+  - name: Fredrick Kamanu, PhD
     role: Computational Biologist
     initials: FK
+    # photo: "https://timibiostat.github.io/docs/people/sabina-murphy.jpg"
+    # link: "https://example.org/profile"
+    # bio: "Add a short bio here."
 
+    
   - name: Yi-Pin Lai, PhD
     role: Computational Biologist
     initials: YL
+    # photo: "https://timibiostat.github.io/docs/people/sabina-murphy.jpg"
+    # link: "https://example.org/profile"
+    # bio: "Add a short bio here."
 
+    
   - name: Giorgio EM Melloni, PhD
     role: Computational Biologist
     initials: GM
+    # photo: "https://timibiostat.github.io/docs/people/sabina-murphy.jpg"
+    # link: "https://example.org/profile"
+    # bio: "Add a short bio here."
 
+    
   - name: Michael G. Palazzolo, MS
     role: Biostatistician
     initials: MP
+    # photo: "https://timibiostat.github.io/docs/people/sabina-murphy.jpg"
+    # link: "https://example.org/profile"
+    # bio: "Add a short bio here."
 
+    
   - name: Xinhui Ran, MS
     role: Biostatistician
     initials: XR
+    # photo: "https://timibiostat.github.io/docs/people/sabina-murphy.jpg"
+    # link: "https://example.org/profile"
+    # bio: "Add a short bio here."
 
+    
   - name: Shuanglu Zhang, MPH
     role: Biostatistician/Programmer
     initials: SZ
+    # photo: "https://timibiostat.github.io/docs/people/sabina-murphy.jpg"
+    # link: "https://example.org/profile"
+    # bio: "Add a short bio here."
 ---
 
 <style>
