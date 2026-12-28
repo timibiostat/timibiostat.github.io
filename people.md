@@ -30,8 +30,8 @@ members:
     role: Director of Statistical Education
     initials: AB
     # photo: "https://timibiostat.github.io/docs/people/sabina-murphy.jpg"
-     link: "https://andreabellavia.github.io/"
-     bio: "Test"
+    link: "https://andreabellavia.github.io/"
+    bio: "Test"
 
     
   - name: Erica L. Goodrich, MS
