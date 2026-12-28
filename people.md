@@ -31,7 +31,7 @@ members:
     initials: AB
     # photo: "https://timibiostat.github.io/docs/people/sabina-murphy.jpg"
     link: "https://andreabellavia.github.io/"
-    bio: "Test"
+    # bio: "Test"
 
     
   - name: Erica L. Goodrich, MS
@@ -70,7 +70,7 @@ members:
     role: Computational Biologist
     initials: YL
     # photo: "https://timibiostat.github.io/docs/people/sabina-murphy.jpg"
-    # link: "https://example.org/profile"
+    link: "https://github.com/yi-pin-lai"
     # bio: "Add a short bio here."
 
     
