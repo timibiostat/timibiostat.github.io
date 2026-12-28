@@ -58,7 +58,7 @@ members:
     # bio: "Add a short bio here."
 
     
-  - name: Fredrick Kamanu, PhD
+  - name: Frederick Kamanu, PhD
     role: Computational Biologist
     initials: FK
     # photo: "https://timibiostat.github.io/docs/people/sabina-murphy.jpg"
