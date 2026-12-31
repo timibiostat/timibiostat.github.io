@@ -6,6 +6,9 @@ permalink: /stats/
 
 ## Selected Publications
 
+- **Gaeta A te al.** [Pseudo-Values for Estimating Observed Risk in Time-to-Event Prediction Model Calibration.](https://www.jclinepi.com/article/S0895-4356(26)00528-7/abstract) *Journal of Clinical Epidemiology*, 2026
+  - [Manuscript repository](https://github.com/auroragaeta/CalibrationTimeToEvent_PV)
+
 - **Lai YP et al.** [Machine Learning–Based Discovery of Clinical Heterogeneity in Polygenic Risk for Coronary Artery Disease](https://doi.org/10.1093/aje/kwag321). *American Journal of Epidemiology*, 2026.
   - [Manuscript repository](https://github.com/yi-pin-lai/ML-based-discovery-of-interactions)
 
